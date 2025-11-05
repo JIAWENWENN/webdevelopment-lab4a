@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+</head>
+<body>
+
+    <h1>Question 1</h1>
+    <p><strong>Task:</strong> Change the content of the paragraph below to "Hello there!".</p>
+    
+    <div id="myElement">
+        <p>Welcome to my website!</p>
+    </div>
+
+    <script>
+        // 1. Select the div with the ID 'myElement'.
+        // 2. Find the <p> tag inside that div.
+        const pElement = document.getElementById('myElement').querySelector('p');
+        
+        // 3. Change the content of the <p> tag.
+        pElement.innerHTML = "Hello there!";
+    </script>
+
+</body>
+</html>
